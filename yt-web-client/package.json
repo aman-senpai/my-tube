@@ -12,12 +12,16 @@
     "@material-tailwind/react": "^2.1.2",
     "encoding": "^0.1.13",
     "firebase": "^11.10.0",
-    "next": "latest",
+    "next": "^16.4.1",
     "react": "latest",
     "react-dom": "latest"
   },
   "overrides": {
-    "@grpc/grpc-js": "1.13.6"
+    "@grpc/grpc-js": "1.13.6",
+    "cross-spawn": "^7.1.0",
+    "postcss-selector-parser": "^6.1.5",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   },
   "devDependencies": {
     "@types/node": "latest",
